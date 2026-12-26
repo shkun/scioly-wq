@@ -16,7 +16,7 @@ const BLUE = '#4db4ff', DEEP = '#1f6fe0', PALE = '#bfeaf7', TEAL = '#38cfc0', SA
 
 // The big picture at the top of each page.
 const bubbles = l => l.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#fff" stroke-width="3"/>`).join('');
-const sea = (y, f = BLUE) => P(`M-6 ${y}q20 -14 38 0t38 0t38 0t38 0t38 0t38 0t38 0t38 0V350H-6Z`, f);
+const sea = (y, f = BLUE) => P(`M-6 ${y}q20 -14 38 0t38 0t38 0t38 0t38 0t38 0t38 0t38 0t38 0V350H-6Z`, f);
 const hydro = (x, y, k = 1, f = CORAL) => `<g transform="translate(${x} ${y}) scale(${k})">${P('M-7 -92H7V4C24 12 30 28 30 46C30 70 16 84 0 84S-30 70 -30 46C-30 28 -24 12 -7 4Z', '#fdfdff')}${P('M-27 54H27C24 74 14 81 0 81S-24 74 -27 54Z', f, 2)}${[-80, -66, -52, -38, -24].map(v => L(`M-7 ${v}H2`, 2.5, D)).join('')}</g>`;
 const grass = (x, y, h = 70) => [[-16, -10], [-8, -4], [0, 2], [8, 8], [16, 16]].map(([a, b], k) => L(`M${x + a * .4} ${y}Q${x + a * .6} ${y - h * .6} ${x + b * 1.6} ${y - h + (k % 2) * 14}`, 6, D) + L(`M${x + a * .4} ${y}Q${x + a * .6} ${y - h * .6} ${x + b * 1.6} ${y - h + (k % 2) * 14}`, 3, GREEN)).join('');
 const heron = (x, y) => `<g transform="translate(${x} ${y})">${L('M-6 60V118M12 60V118M-6 118H-18M12 118H0', 5, D)}${P('M-34 34C-20 4 26 6 50 48C30 66 -14 70 -34 34Z', '#7a9cd8')}${L('M-26 30C-48 4 -6 -20 -26 -46', 15, D)}${L('M-26 30C-48 4 -6 -20 -26 -46', 9, '#eef3ff')}${P('M-40 -60C-30 -72 -10 -66 -12 -50C-18 -40 -34 -42 -40 -50L-88 -46Z', '#eef3ff')}${L('M-34 -62Q-10 -66 8 -50', 5, D)}${`<circle cx="-30" cy="-55" r="3.5" fill="${D}"/>`}${P('M-10 30Q22 24 50 48Q20 56 -10 30Z', '#4d6fb0', 2)}</g>`;
