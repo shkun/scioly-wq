@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Water quality crew</title>
+<meta name="claude:search" content="Daily study website for two middle school Science Olympiad partners preparing for Water Quality. Pick a nickname, follow today’s tasks, read short lessons, learn 23 reef organisms, flip cards and see key dates on a calendar. Bright flat drawings of reefs, estuaries and water tests. Also called a study planner or revision site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1C20 9 27 14 27 21A11 10.500 0 0 1 5 21C5 14 12 9 16 1Z' fill='%231576c4'/%3E%3Ccircle cx='12' cy='20' r='3' fill='%23fff'/%3E%3Ccircle cx='20' cy='20' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css">
+</head><body>
+<header id="bar"></header>
+<main id="app"><p class="wrap">Loading your study plan…</p></main>
+<script type="module">
+// GitHub Pages lets browsers keep files for 10 minutes. Ask for changes first, so new lessons never run on old code.
+const css = document.querySelector('link[href="css/site.css"]'), get = (f, cache) => fetch(f, { cache }).then(r => r.ok ? r.text() : null).catch(() => null);
+const check = Promise.all([
+  ...['app', 'logic', 'figures', 'reef', 'sync', 'quiz'].map(n => get(`js/${n}.js`, 'no-cache')),
+  get('css/site.css', 'force-cache').then(async old => { const now = await get('css/site.css', 'no-cache'); if (now && now !== old) { const next = css.cloneNode(); next.href = `css/site.css?${Date.now()}`; next.onload = () => css.remove(); css.after(next); } })
+]);
+await Promise.race([check, new Promise(r => setTimeout(r, 4000))]);
+import('./js/app.js');
+</script>
+</body></html>

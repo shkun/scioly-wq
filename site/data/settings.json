@@ -1,0 +1,19 @@
+{
+  "kids": ["Atharva", "Yuvan"],
+  "names": {},
+  "sample": false,
+  "api": null,
+  "testsApi": null,
+  "dates": [
+    {"id": "greeley", "date": "2027-01-18", "end": "2027-01-24", "title": "Horace Greeley Invitational", "kind": "Satellite", "note": "Taken remotely, on the day your coach picks. Ask if the salinometer will be tested."},
+    {"id": "mhhs", "date": "2027-02-14", "title": "Mountain House High School", "kind": "In person", "note": "Bring goggles, your salinometer, two calculators, pencils and the note sheet."},
+    {"id": "berkeley", "date": "2027-02-27", "title": "Berkeley Invitational", "kind": "In person", "note": "Bring goggles, your salinometer, two calculators, pencils and the note sheet."},
+    {"id": "regionals", "date": "2027-03-13", "title": "San Joaquin County Regionals", "kind": "The big one", "note": "Bring goggles, your salinometer, two calculators, pencils and the note sheet."}
+  ],
+  "tests": [
+    {"n": 1, "points": 60, "minutes": 40, "about": "A first look at all four parts, with 8 organisms to name."},
+    {"n": 2, "points": 60, "minutes": 40, "about": "Reef zones, an oxygen graph and salinity math."},
+    {"n": 3, "points": 60, "minutes": 40, "about": "A sewage case, look-alike fish and treatment steps."},
+    {"n": 4, "points": 60, "minutes": 40, "about": "The hardest one: linked data, reef surveys and longer math."}
+  ]
+}
