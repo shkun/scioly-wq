@@ -2,8 +2,8 @@
   "kids": ["Atharva", "Yuvan"],
   "names": {},
   "sample": false,
-  "api": null,
-  "testsApi": null,
+  "api": "https://script.google.com/macros/s/AKfycbwnq1koqwhuZH6b9ofKQwXqaeP7JadJCLSWkE4dVNJ3cQQRB7PQ0RBQ9gwGBIeuyUyi/exec",
+  "testsApi": "https://script.google.com/macros/s/AKfycbwMglfs73fuX40KcsTi4jO7UreDo8-bHI3TBkRC1zIL6k8Zv6sIf86-ccPnJCTULEFZ8w/exec",
   "dates": [
     {"id": "greeley", "date": "2027-01-18", "end": "2027-01-24", "title": "Horace Greeley Invitational", "kind": "Satellite", "note": "Taken remotely, on the day your coach picks. Ask if the salinometer will be tested."},
     {"id": "mhhs", "date": "2027-02-14", "title": "Mountain House High School", "kind": "In person", "note": "Bring goggles, your salinometer, two calculators, pencils and the note sheet."},
