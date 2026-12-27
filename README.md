@@ -11,6 +11,7 @@ Edit the files in `site/data`, then run `npm test`.
 | `settings.json` | Nicknames, key dates, test list and the two Google script addresses. The entries in `kids` must match `KIDS` in both Google scripts |
 | `plan.json` | Daily tasks, then weekly themes |
 | `lessons.json` | Study guide lessons |
+| `full/ID.json` | Full chapters. The lesson also needs `"full"` with the same minutes |
 | `reef.json` | The 23 reef organisms. Each is drawn in `site/js/reef.js` |
 | `cards.json` | Flash card decks |
 | `coverage.json` | Contest topics, and where the site covers each one |
