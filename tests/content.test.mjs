@@ -47,7 +47,7 @@ test('full chapters are complete and link to a source for more reading', () => {
     const f = JSON.parse(readFileSync(new URL(`data/full/${l.id}.json`, site)));
     assert.equal(f.mins, l.full);
     assert.ok(f.sections.length >= 5 && f.quiz.length >= 10, l.id);
-    assert.match(f.book[1], /^https:\/\/((www|oceanservice|www\.fisheries)\.noaa\.gov|www\.(usgs|epa)\.gov|openstax\.org)\//);
+    assert.match(f.book[1], /^https:\/\/((www|oceanservice|www\.fisheries)\.noaa\.gov|www\.(usgs|epa)\.gov|openstax\.org|www\.soinc\.org)\//);
     assert.equal(f.sections.flatMap(s => s[1]).filter(b => b[0] === 'fun').length, 1, `${l.id} light line`);
     for (const [title, blocks] of f.sections) for (const [k, a, rows] of blocks) {
       assert.ok(['p', 'sub', 'ul', 'ol', 'table', 'fig', 'key', 'fun', 'try'].includes(k), `${title} ${k}`);
